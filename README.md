@@ -17,3 +17,4 @@ How to run:
 1. Clone repository
 2. Import student_db.sql
 3. Run on localhost
+4. check project
